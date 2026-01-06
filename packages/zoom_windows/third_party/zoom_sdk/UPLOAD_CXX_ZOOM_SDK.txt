@@ -1,0 +1,13 @@
+IMPORTANT: MISSING ZOOM SDK
+===========================
+
+The C++ Zoom SDK libraries are too large to be included in this GitHub repository and have been ignored via .gitignore.
+
+You must manually download/add the Zoom Meeting SDK for Windows (v6.6.11.23775) to this folder.
+
+Expected Path:
+packages/zoom_windows/third_party/zoom_sdk/zoom-sdk-windows-6.6.11.23775
+
+Inside this folder, you should have the standard SDK structure (bin, h, lib, etc.).
+
+If you do not add these files, the project WILL NOT BUILD.
