@@ -24,8 +24,9 @@ The structure should look like:
 ## Getting Started
 
 ### Prerequisites
-- Flutter SDK installed.
-- Visual Studio 2019 or later with "Desktop development with C++".
+- **Flutter SDK**: v3.38.3 (Stable) or higher.
+- **C++ Standard**: C++ 17 (Defined in `windows/CMakeLists.txt`).
+- **Visual Studio**: 2019 or later with "Desktop development with C++".
 
 ### Installation
 1.  Clone the repo:
